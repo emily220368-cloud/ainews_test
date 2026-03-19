@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body { font-family: 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif; line-height: 1.6; color: #333; margin: 0; padding: 0; background-color: #f4f7f9; }
+        .container { max-width: 600px; margin: 20px auto; background: #ffffff; border-radius: 12px; overflow: hidden; border: 1px solid #e1e8ed; }
+        .header { background: #1a73e8; color: #ffffff; padding: 30px 20px; text-align: center; }
+        .header h1 { margin: 0; font-size: 24px; font-weight: bold; }
+        .header p { margin: 5px 0 0; opacity: 0.9; font-size: 14px; }
+        
+        .section { padding: 20px; }
+        /* 메인 인사이트 섹션 */
+        .main-insight { background: #e8f0fe; border-left: 5px solid #1a73e8; padding: 15px; margin-bottom: 25px; border-radius: 4px; }
+        .insight-title { color: #1a73e8; font-weight: bold; font-size: 16px; margin-bottom: 8px; display: block; }
+        
+        /* 카테고리별 스타일 */
+        .category-title { font-size: 18px; font-weight: bold; color: #202124; border-bottom: 2px solid #1a73e8; padding-bottom: 5px; margin-top: 30px; margin-bottom: 15px; }
+        .category-insight { font-size: 14px; color: #5f6368; font-style: italic; margin-bottom: 15px; padding-left: 10px; border-left: 3px solid #dadce0; }
+        
+        /* 뉴스 카드 */
+        .card { border: 1px solid #f1f3f4; border-radius: 8px; padding: 15px; margin-bottom: 15px; transition: 0.3s; }
+        .news-title { font-size: 16px; font-weight: bold; color: #1a73e8; text-decoration: none; display: block; margin-bottom: 8px; }
+        .news-summary { font-size: 14px; color: #3c4043; margin-bottom: 10px; }
+        .news-link { font-size: 12px; color: #70757a; text-decoration: underline; }
+        
+        .footer { background: #f8f9fa; padding: 20px; text-align: center; font-size: 12px; color: #9aa0a6; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Daily AI Intelligence</h1>
+            <p>2026년 3월 19일 목요일 | 오늘 아침의 주요 AI 뉴스</p>
+        </div>
+
+        <div class="section">
+            <div class="main-insight">
+                <span class="insight-title">💡 Today's Overall Insight</span>
+                오늘은 AI 산업과 정부 정책의 융합이 가속화되는 양상을 보입니다. 특히 생성형 AI의 교육 현장 도입을 위한 제도적 장치 마련이 전 세계적인 화두로 떠오르고 있습니다.
+            </div>
+
+            <div class="category-title">🚀 AI 산업</div>
+            <div class="category-insight">"대규모 자본 투입에서 효율 중심의 경량 모델(SLM) 경쟁으로 시장 흐름이 변하고 있습니다."</div>
+            
+            <div class="card">
+                <a href="#" class="news-title">Gemini 2.5 Flash 출시, 추론 속도 2배 향상</a>
+                <div class="news-summary">구글이 새로운 최적화 모델을 발표했습니다. 기존 버전 대비 대기 시간이 대폭 줄어들어 실시간 대화형 서비스에 최적화되었습니다.</div>
+                <a href="#" class="news-link">원본 기사 보기 →</a>
+            </div>
+            <div class="category-title">🎓 AI 교육</div>
+            <div class="category-insight">"단순 도구 활용을 넘어 AI 문해력(Literacy)이 필수 교육 과정에 편입되고 있습니다."</div>
+            
+            <div class="card">
+                <a href="#" class="news-title">공교육 내 AI 디지털 교과서 전면 도입 가속화</a>
+                <div class="news-summary">맞춤형 학습을 지원하는 AI 교과서가 일선 학교에 보급되며, 교사의 역할은 멘토링 중심으로 변화할 전망입니다.</div>
+                <a href="#" class="news-link">원본 기사 보기 →</a>
+            </div>
+
+            <div class="category-title">⚖️ AI 정부정책</div>
+            <div class="category-insight">"AI 규제 샌드박스를 통한 혁신과 안전성 확보라는 두 마리 토끼를 잡으려는 움직임이 활발합니다."</div>
+            
+            <div class="card">
+                <a href="#" class="news-title">AI 기본법 국회 통과, 산업 육성 기틀 마련</a>
+                <div class="news-summary">AI 기술의 안전한 사용을 권고하고 기업의 혁신을 지원하는 내용을 골자로 한 법안이 통과되었습니다.</div>
+                <a href="#" class="news-link">원본 기사 보기 →</a>
+            </div>
+        </div>
+
+        <div class="footer">
+            본 메일은 Google Apps Script와 Gemini API를 통해 자동 생성되었습니다.<br>
+            수집된 데이터는 Google Sheets에 안전하게 저장 중입니다.
+        </div>
+    </div>
+</body>
+</html>
